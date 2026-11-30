@@ -1,0 +1,758 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth bg-[#070708]">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dantale Watch Dealers | Fine Luxury Timepieces — Pune, India</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              obsidian: "#070708",
+              charcoal: "#111114",
+              gold: {
+                DEFAULT: "#D4AF37",
+                champagne: "#E5C778",
+                bronze: "#9C7A3C",
+                muted: "#C5A059",
+              },
+            },
+            fontFamily: {
+              serif: ['"Cormorant Garamond"', "Georgia", "serif"],
+              sans: ['"Plus Jakarta Sans"', "system-ui", "sans-serif"],
+            },
+            backgroundImage: {
+              "gold-gradient":
+                "linear-gradient(135deg, #F3DF9E 0%, #D4AF37 45%, #9C7A3C 100%)",
+            },
+          },
+        },
+      };
+    </script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <style>
+      html,
+      body {
+        background-color: #070708;
+        color: #f5f5f4;
+        overflow-x: hidden;
+        font-family: "Plus Jakarta Sans", system-ui, sans-serif;
+      }
+      ::-webkit-scrollbar {
+        width: 6px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #070708;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: linear-gradient(180deg, #9c7a3c, #d4af37);
+        border-radius: 9999px;
+      }
+      .gold-text-shimmer {
+        background: linear-gradient(110deg, #c5a059 10%, #f6e5ab 38%, #d4af37 58%, #9c7a3c 90%);
+        background-size: 200% auto;
+        -webkit-background-clip: text;
+        background-clip: text;
+        color: transparent;
+        animation: shimmer 6s linear infinite;
+      }
+      @keyframes shimmer {
+        0% { background-position: 0% center; }
+        100% { background-position: 200% center; }
+      }
+      .luxury-card-border {
+        position: relative;
+      }
+      .luxury-card-border::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        padding: 1px;
+        border-radius: inherit;
+        background: linear-gradient(145deg, rgba(212, 175, 55, 0.35), rgba(255, 255, 255, 0.05) 45%, rgba(156, 122, 60, 0.2));
+        -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+        -webkit-mask-composite: xor;
+        mask-composite: exclude;
+        pointer-events: none;
+      }
+    </style>
+  </head>
+  <body class="bg-[#070708] text-neutral-100 antialiased selection:bg-[#D4AF37]/30 selection:text-[#F3DF9E]">
+    <!-- Preloader -->
+    <div id="preloader" class="fixed inset-0 z-[100] flex flex-col items-center justify-center bg-[#050506] transition-opacity duration-500">
+      <div class="mb-6 flex h-16 w-16 items-center justify-center rounded-full border border-[#D4AF37]/40 bg-[#0D0D10] shadow-[0_0_40px_rgba(212,175,55,0.18)]">
+        <span class="font-serif text-2xl tracking-widest text-[#E5C778]">D</span>
+      </div>
+      <p class="font-serif text-xl tracking-[0.35em] text-neutral-100 sm:text-2xl">DANTALE</p>
+      <p class="mt-1.5 text-[10px] uppercase tracking-[0.42em] text-[#C5A059]">Watch Dealers • Pune</p>
+      <div class="mt-8 h-[1px] w-48 overflow-hidden bg-neutral-800">
+        <div id="preloader-bar" class="h-full w-0 bg-gradient-to-r from-[#9C7A3C] via-[#F3DF9E] to-[#D4AF37] transition-all duration-75"></div>
+      </div>
+    </div>
+
+    <!-- Navbar -->
+    <header id="navbar" class="fixed inset-x-0 top-0 z-50 bg-gradient-to-b from-[#070708]/90 via-[#070708]/40 to-transparent py-5 transition-all duration-500">
+      <div class="mx-auto flex max-w-7xl items-center justify-between px-5 sm:px-8">
+        <a href="#home" class="group flex items-center gap-3">
+          <div class="flex h-9 w-9 items-center justify-center rounded-full border border-[#D4AF37]/45 bg-[#0D0D10]/90 group-hover:border-[#E5C778]">
+            <span class="font-serif text-base font-semibold tracking-wider text-[#E5C778]">D</span>
+          </div>
+          <div class="flex flex-col">
+            <span class="font-serif text-sm font-semibold tracking-[0.22em] text-neutral-100 sm:text-base">DANTALE WATCH DEALERS</span>
+            <span class="text-[9px] uppercase tracking-[0.34em] text-[#C5A059]">Pune • Fine Timepieces</span>
+          </div>
+        </a>
+
+        <nav class="hidden items-center gap-8 lg:flex">
+          <a href="#home" class="text-xs font-medium uppercase tracking-[0.2em] text-neutral-300 transition hover:text-[#E5C778]">Home</a>
+          <a href="#collections" class="text-xs font-medium uppercase tracking-[0.2em] text-neutral-300 transition hover:text-[#E5C778]">Collections</a>
+          <a href="#about" class="text-xs font-medium uppercase tracking-[0.2em] text-neutral-300 transition hover:text-[#E5C778]">About Us</a>
+          <a href="#why-us" class="text-xs font-medium uppercase tracking-[0.2em] text-neutral-300 transition hover:text-[#E5C778]">Why Choose Us</a>
+          <a href="#contact" class="text-xs font-medium uppercase tracking-[0.2em] text-neutral-300 transition hover:text-[#E5C778]">Contact</a>
+        </nav>
+
+        <div class="flex items-center gap-3">
+          <a
+            href="https://wa.me/919822116522?text=Hello%20Dantale%20Watch%20Dealers%2C%20I%20am%20interested%20in%20exploring%20your%20luxury%20watch%20collection.%20Please%20share%20more%20details."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="hidden items-center gap-2 rounded-full bg-gold-gradient px-5 py-2.5 text-[11px] font-semibold uppercase tracking-[0.18em] text-[#070708] shadow-[0_0_25px_rgba(212,175,55,0.28)] transition hover:shadow-[0_0_35px_rgba(212,175,55,0.48)] sm:inline-flex"
+          >
+            WhatsApp Enquiry
+          </a>
+          <button id="open-menu" type="button" aria-label="Open menu" class="inline-flex h-10 w-10 items-center justify-center rounded-full border border-[#D4AF37]/30 bg-[#111114]/80 text-[#E5C778] lg:hidden">
+            <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-drawer" class="pointer-events-none fixed inset-0 z-[60] bg-[#070708]/95 opacity-0 backdrop-blur-2xl transition-all duration-300 lg:hidden">
+      <div class="flex h-full flex-col justify-between px-7 py-7">
+        <div class="flex items-center justify-between border-b border-[#D4AF37]/20 pb-5">
+          <div>
+            <p class="font-serif text-base tracking-[0.22em] text-neutral-100">DANTALE WATCH DEALERS</p>
+            <p class="text-[10px] uppercase tracking-[0.3em] text-[#C5A059]">Pune, Maharashtra</p>
+          </div>
+          <button id="close-menu" type="button" aria-label="Close menu" class="flex h-10 w-10 items-center justify-center rounded-full border border-[#D4AF37]/30 text-[#E5C778]">✕</button>
+        </div>
+        <nav class="flex flex-col gap-6 py-8">
+          <a href="#home" class="mobile-nav-link font-serif text-3xl text-neutral-100 hover:text-[#E5C778]">01 &nbsp; Home</a>
+          <a href="#collections" class="mobile-nav-link font-serif text-3xl text-neutral-100 hover:text-[#E5C778]">02 &nbsp; Collections</a>
+          <a href="#about" class="mobile-nav-link font-serif text-3xl text-neutral-100 hover:text-[#E5C778]">03 &nbsp; About Us</a>
+          <a href="#why-us" class="mobile-nav-link font-serif text-3xl text-neutral-100 hover:text-[#E5C778]">04 &nbsp; Why Choose Us</a>
+          <a href="#contact" class="mobile-nav-link font-serif text-3xl text-neutral-100 hover:text-[#E5C778]">05 &nbsp; Contact</a>
+        </nav>
+        <a
+          href="https://wa.me/919822116522?text=Hello%20Dantale%20Watch%20Dealers%2C%20I%20am%20interested%20in%20exploring%20your%20luxury%20watch%20collection.%20Please%20share%20more%20details."
+          target="_blank"
+          rel="noopener noreferrer"
+          class="flex w-full items-center justify-center rounded-full bg-gold-gradient px-6 py-4 text-xs font-semibold uppercase tracking-[0.2em] text-[#070708]"
+        >Enquire on WhatsApp</a>
+      </div>
+    </div>
+
+    <main>
+      <!-- Hero Section -->
+      <section id="home" class="relative flex min-h-screen items-center overflow-hidden bg-[#070708] pt-24 pb-16 sm:pt-28">
+        <div class="pointer-events-none absolute -left-32 top-20 h-96 w-96 rounded-full bg-[#D4AF37]/10 blur-[140px]"></div>
+        <div class="pointer-events-none absolute bottom-0 right-0 h-[500px] w-[500px] rounded-full bg-[#9C7A3C]/10 blur-[160px]"></div>
+
+        <div class="relative z-10 mx-auto grid w-full max-w-7xl grid-cols-1 items-center gap-8 px-5 sm:px-8 lg:grid-cols-12 lg:gap-4">
+          <div class="order-2 flex flex-col items-start lg:order-1 lg:col-span-6">
+            <div class="hero-stagger mb-6 inline-flex items-center gap-3 rounded-full border border-[#D4AF37]/25 bg-[#111114]/80 px-4 py-1.5 backdrop-blur-md">
+              <span class="h-1.5 w-1.5 rounded-full bg-[#D4AF37]"></span>
+              <span class="text-[10px] font-medium uppercase tracking-[0.3em] text-[#E5C778]">Pune • Private Horological Showcase</span>
+            </div>
+
+            <h1 class="hero-stagger font-serif text-4xl font-medium leading-[1.06] tracking-[0.04em] text-neutral-50 sm:text-5xl md:text-6xl xl:text-[66px]">
+              TIMELESS ELEGANCE.<br />
+              <span class="gold-text-shimmer">EXCEPTIONAL CRAFTSMANSHIP.</span>
+            </h1>
+
+            <p class="hero-stagger mt-6 max-w-xl text-base font-light leading-relaxed text-neutral-300/90 sm:text-lg">
+              Discover the world of fine timepieces with Dantale Watch Dealers, Pune. Where precision meets prestige.
+            </p>
+
+            <div class="hero-stagger mt-10 flex w-full flex-col gap-4 sm:w-auto sm:flex-row sm:items-center">
+              <a href="#collections" class="inline-flex items-center justify-center gap-2 rounded-full bg-gold-gradient px-8 py-4 text-xs font-semibold uppercase tracking-[0.2em] text-[#070708] shadow-[0_10px_35px_rgba(212,175,55,0.25)] transition hover:brightness-110">
+                EXPLORE COLLECTION
+              </a>
+              <a
+                href="https://wa.me/919822116522?text=Hello%20Dantale%20Watch%20Dealers%2C%20I%20am%20interested%20in%20exploring%20your%20luxury%20watch%20collection.%20Please%20share%20more%20details."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center justify-center gap-2 rounded-full border border-[#D4AF37]/45 bg-[#111114]/70 px-8 py-4 text-xs font-semibold uppercase tracking-[0.2em] text-[#E5C778] backdrop-blur-md transition hover:border-[#E5C778] hover:bg-[#D4AF37]/10"
+              >
+                ENQUIRE ON WHATSAPP
+              </a>
+            </div>
+
+            <div class="hero-stagger mt-12 grid w-full max-w-md grid-cols-3 gap-6 border-t border-neutral-800/80 pt-7">
+              <div>
+                <p class="font-serif text-2xl text-[#E5C778]">Pune</p>
+                <p class="mt-1 text-[10px] uppercase tracking-[0.22em] text-neutral-400">Maharashtra</p>
+              </div>
+              <div>
+                <p class="font-serif text-2xl text-[#E5C778]">1-on-1</p>
+                <p class="mt-1 text-[10px] uppercase tracking-[0.22em] text-neutral-400">Personal Guidance</p>
+              </div>
+              <div>
+                <p class="font-serif text-2xl text-[#E5C778]">Direct</p>
+                <p class="mt-1 text-[10px] uppercase tracking-[0.22em] text-neutral-400">WhatsApp Desk</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- 3D Watch Mount -->
+          <div class="order-1 lg:order-2 lg:col-span-6">
+            <div class="relative h-[420px] w-full sm:h-[540px] lg:h-[640px]">
+              <div class="pointer-events-none absolute left-1/2 top-1/2 h-80 w-80 -translate-x-1/2 -translate-y-1/2 rounded-full bg-[#D4AF37]/15 blur-[110px] sm:h-[420px] sm:w-[420px]"></div>
+              <div id="hero-3d-mount" class="h-full w-full cursor-grab active:cursor-grabbing"></div>
+              <p class="pointer-events-none absolute bottom-4 left-1/2 -translate-x-1/2 whitespace-nowrap text-[10px] uppercase tracking-[0.32em] text-neutral-500">
+                Interactive 3D Timepiece • Move Cursor or Scroll
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Collection Section -->
+      <section id="collections" class="relative bg-[#09090B] py-24 sm:py-32">
+        <div class="mx-auto max-w-7xl px-5 sm:px-8">
+          <div class="flex flex-col items-start justify-between gap-8 md:flex-row md:items-end">
+            <div>
+              <p class="text-[11px] font-medium uppercase tracking-[0.34em] text-[#C5A059]">Curated Showcase • Sample Preview</p>
+              <h2 class="mt-3 font-serif text-4xl font-medium tracking-wide text-neutral-50 sm:text-5xl">THE ART OF TIME</h2>
+              <p class="mt-3 max-w-xl text-base font-light text-neutral-400">Explore a world where every timepiece tells a story.</p>
+            </div>
+            <div id="category-filters" class="flex flex-wrap gap-2"></div>
+          </div>
+
+          <div class="mt-8 rounded-xl border border-[#D4AF37]/20 bg-[#101014]/80 px-5 py-3.5 text-xs text-neutral-400">
+            <span class="font-semibold uppercase tracking-[0.18em] text-[#E5C778]">Showcase Note:</span>
+            The timepieces displayed below are illustrative sample previews. Contact <span class="text-neutral-200">Dantale Watch Dealers (Ninad Dantale)</span> directly on WhatsApp for live availability and bespoke enquiries.
+          </div>
+
+          <div id="collection-grid" class="mt-12 grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3"></div>
+        </div>
+      </section>
+
+      <!-- Brand Experience -->
+      <section id="about" class="relative overflow-hidden bg-[#070708] py-24 sm:py-36">
+        <div class="mx-auto grid max-w-7xl grid-cols-1 items-center gap-12 px-5 sm:px-8 lg:grid-cols-12 lg:gap-16">
+          <div class="lg:col-span-6">
+            <div class="luxury-card-border overflow-hidden rounded-2xl bg-[#101014]">
+              <img
+                src="https://images.unsplash.com/photo-1772949400424-c64bfb7bdbd2?auto=format&fit=crop&w=1400&q=85"
+                alt="Luxury gold and obsidian watch detail"
+                class="editorial-reveal-img h-[400px] w-full object-cover sm:h-[540px]"
+              />
+            </div>
+          </div>
+          <div class="lg:col-span-6">
+            <p class="text-[11px] font-medium uppercase tracking-[0.34em] text-[#C5A059]">The Philosophy • Pune</p>
+            <h2 class="mt-4 font-serif text-4xl font-medium leading-[1.12] tracking-wide text-neutral-50 sm:text-5xl">
+              BEYOND TIME.<br /><span class="gold-text-shimmer">BEYOND ORDINARY.</span>
+            </h2>
+            <p class="mt-7 text-lg font-light leading-relaxed text-neutral-300">
+              At Dantale Watch Dealers, we believe that a timepiece is more than an instrument of time. It is an expression of individuality, craftsmanship and timeless style.
+            </p>
+            <p class="mt-5 text-sm font-light leading-relaxed text-neutral-400">
+              Guided personally by Ninad Dantale in Pune, every conversation is tailored around your taste—whether you gravitate toward understated dress silhouettes, refined automatic calibres, or commanding chronograph statements.
+            </p>
+            <div class="mt-10 flex flex-wrap items-center gap-6 border-t border-neutral-800 pt-8">
+              <a
+                href="https://wa.me/919822116522?text=Hello%20Ninad%20Dantale%2C%20I%20would%20love%20to%20learn%20more%20about%20Dantale%20Watch%20Dealers."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center gap-2.5 rounded-full bg-gold-gradient px-7 py-3.5 text-xs font-semibold uppercase tracking-[0.18em] text-[#070708]"
+              >Speak With Ninad Dantale</a>
+              <span class="text-xs uppercase tracking-[0.24em] text-neutral-400">Pune, Maharashtra</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Why Choose Section -->
+      <section id="why-us" class="relative border-y border-neutral-900 bg-[#0B0B0E] py-24 sm:py-32">
+        <div class="mx-auto max-w-7xl px-5 sm:px-8">
+          <div class="mx-auto max-w-2xl text-center">
+            <p class="text-[11px] font-medium uppercase tracking-[0.34em] text-[#C5A059]">The Dantale Standard</p>
+            <h2 class="mt-3 font-serif text-4xl font-medium tracking-wide text-neutral-50 sm:text-5xl">WHY CHOOSE DANTALE WATCH DEALERS</h2>
+          </div>
+          <div class="mt-14 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
+            <div class="luxury-card-border rounded-2xl bg-[#111116] p-7">
+              <span class="font-serif text-lg text-[#C5A059]">01</span>
+              <h3 class="mt-5 font-serif text-2xl text-neutral-100">Curated Timepieces</h3>
+              <p class="mt-3 text-sm font-light leading-relaxed text-neutral-400">A thoughtfully chosen range of dress, automatic, and chronograph styles selected for lasting aesthetic distinction.</p>
+            </div>
+            <div class="luxury-card-border rounded-2xl bg-[#111116] p-7">
+              <span class="font-serif text-lg text-[#C5A059]">02</span>
+              <h3 class="mt-5 font-serif text-2xl text-neutral-100">Personalised Assistance</h3>
+              <p class="mt-3 text-sm font-light leading-relaxed text-neutral-400">One-on-one consultations led by Ninad Dantale to help match every wrist with a timepiece suited to your taste.</p>
+            </div>
+            <div class="luxury-card-border rounded-2xl bg-[#111116] p-7">
+              <span class="font-serif text-lg text-[#C5A059]">03</span>
+              <h3 class="mt-5 font-serif text-2xl text-neutral-100">Premium Shopping Experience</h3>
+              <p class="mt-3 text-sm font-light leading-relaxed text-neutral-400">An unhurried, discreet, and refined consultation approach tailored around appreciation for fine watchmaking.</p>
+            </div>
+            <div class="luxury-card-border rounded-2xl bg-[#111116] p-7">
+              <span class="font-serif text-lg text-[#C5A059]">04</span>
+              <h3 class="mt-5 font-serif text-2xl text-neutral-100">Direct Customer Enquiries</h3>
+              <p class="mt-3 text-sm font-light leading-relaxed text-neutral-400">Seamless, transparent communication directly via WhatsApp for quick answers, showcase visuals, and enquiries.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Gallery -->
+      <section class="relative bg-[#070708] py-24 sm:py-32">
+        <div class="mx-auto max-w-7xl px-5 sm:px-8">
+          <div class="flex flex-col justify-between gap-4 md:flex-row md:items-end">
+            <div>
+              <p class="text-[11px] font-medium uppercase tracking-[0.34em] text-[#C5A059]">Horological Perspectives • Visual Style Examples</p>
+              <h2 class="mt-3 font-serif text-4xl font-medium tracking-wide text-neutral-50 sm:text-5xl">SIGNATURE WATCH STYLES</h2>
+            </div>
+            <p class="max-w-md text-sm font-light text-neutral-400">Visual style inspirations across five iconic watchmaking categories. Actual stock photographs are shared upon WhatsApp enquiry.</p>
+          </div>
+          <div id="gallery-grid" class="mt-12 grid grid-cols-1 gap-4 lg:flex lg:h-[520px]"></div>
+        </div>
+      </section>
+
+      <!-- Contact Section -->
+      <section id="contact" class="relative overflow-hidden border-t border-neutral-900 bg-[#09090C] py-24 sm:py-32">
+        <div class="relative z-10 mx-auto max-w-7xl px-5 sm:px-8">
+          <div class="mx-auto max-w-2xl text-center">
+            <p class="text-[11px] font-medium uppercase tracking-[0.34em] text-[#C5A059]">Private Consultation</p>
+            <h2 class="mt-3 font-serif text-4xl font-medium tracking-wide text-neutral-50 sm:text-5xl">YOUR NEXT TIMEPIECE AWAITS.</h2>
+            <p class="mt-4 text-sm font-light text-neutral-400 sm:text-base">Connect directly with Ninad Dantale in Pune via WhatsApp for personal assistance and collection enquiries.</p>
+          </div>
+
+          <div class="mt-14 grid grid-cols-1 gap-8 lg:grid-cols-12">
+            <div class="luxury-card-border rounded-2xl bg-[#101014] p-7 sm:p-10 lg:col-span-6">
+              <h3 class="font-serif text-2xl tracking-wide text-[#E5C778]">Dantale Watch Dealers</h3>
+              <div class="mt-6 space-y-4 border-b border-neutral-800 pb-6 text-sm">
+                <p><span class="text-neutral-500 uppercase tracking-widest text-[10px] block">Contact</span> Ninad Dantale</p>
+                <p><span class="text-neutral-500 uppercase tracking-widest text-[10px] block">Location</span> Pune, Maharashtra, India</p>
+                <p><span class="text-neutral-500 uppercase tracking-widest text-[10px] block">WhatsApp</span> <a href="https://wa.me/919822116522" target="_blank" rel="noopener noreferrer" class="text-[#E5C778] hover:underline">+91 98221 16522</a></p>
+              </div>
+              <form id="whatsapp-form" class="mt-6 space-y-4">
+                <input id="cust-name" type="text" placeholder="Your Name (Optional)" class="w-full rounded-xl border border-neutral-800 bg-[#09090C] px-4 py-3 text-sm text-neutral-100 placeholder-neutral-500 outline-none focus:border-[#D4AF37]/60" />
+                <textarea id="cust-note" rows="3" placeholder="Tell us the style of timepiece you are exploring..." class="w-full rounded-xl border border-neutral-800 bg-[#09090C] px-4 py-3 text-sm text-neutral-100 placeholder-neutral-500 outline-none focus:border-[#D4AF37]/60"></textarea>
+                <button type="submit" class="w-full rounded-full bg-gold-gradient px-7 py-3.5 text-xs font-semibold uppercase tracking-[0.18em] text-[#070708]">Send via WhatsApp</button>
+              </form>
+            </div>
+
+            <div class="luxury-card-border flex flex-col overflow-hidden rounded-2xl bg-[#101014] lg:col-span-6">
+              <div class="border-b border-neutral-800 px-6 py-4">
+                <p class="text-[10px] uppercase tracking-[0.26em] text-[#C5A059]">Location Overview</p>
+                <p class="mt-0.5 font-serif text-lg text-neutral-100">Pune, Maharashtra, India</p>
+              </div>
+              <iframe
+                title="Pune, Maharashtra, India Map"
+                src="https://www.google.com/maps?q=Pune,Maharashtra,India&z=12&output=embed"
+                loading="lazy"
+                class="min-h-[360px] w-full flex-1 border-0 opacity-85 contrast-125 grayscale invert-[0.92] hue-rotate-180"
+              ></iframe>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-[#D4AF37]/20 bg-[#050506] py-14">
+      <div class="mx-auto flex max-w-7xl flex-col justify-between gap-6 px-5 sm:flex-row sm:items-center sm:px-8">
+        <div>
+          <p class="font-serif text-xl tracking-[0.22em] text-neutral-100">DANTALE WATCH DEALERS</p>
+          <p class="mt-1 text-xs uppercase tracking-[0.26em] text-[#C5A059]">Pune, Maharashtra, India • +91 98221 16522</p>
+        </div>
+        <p class="text-xs text-neutral-500">© 2026 Dantale Watch Dealers. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <!-- Floating WhatsApp -->
+    <a
+      href="https://wa.me/919822116522?text=Hello%20Dantale%20Watch%20Dealers%2C%20I%20am%20interested%20in%20exploring%20your%20luxury%20watch%20collection.%20Please%20share%20more%20details."
+      target="_blank"
+      rel="noopener noreferrer"
+      class="fixed bottom-5 right-5 z-50 flex items-center gap-2.5 rounded-full border border-[#D4AF37]/50 bg-[#0D0D10]/90 px-4 py-3 text-[#E5C778] shadow-[0_12px_40px_rgba(0,0,0,0.75)] backdrop-blur-xl transition hover:scale-105 hover:bg-gold-gradient hover:text-[#070708] sm:bottom-7 sm:right-7"
+    >
+      <span class="h-2.5 w-2.5 rounded-full bg-[#D4AF37]"></span>
+      <span class="text-[11px] font-semibold uppercase tracking-[0.18em]">WhatsApp</span>
+    </a>
+
+    <!-- Watch Details Modal -->
+    <div id="watch-modal" class="fixed inset-0 z-[70] hidden items-center justify-center bg-black/85 p-4 backdrop-blur-xl sm:p-6">
+      <div class="luxury-card-border relative grid max-h-[90vh] w-full max-w-4xl grid-cols-1 overflow-y-auto rounded-2xl bg-[#0D0D10] md:grid-cols-2" onclick="event.stopPropagation()">
+        <button id="modal-close" type="button" class="absolute right-4 top-4 z-20 flex h-9 w-9 items-center justify-center rounded-full border border-[#D4AF37]/35 bg-[#070708]/80 text-[#E5C778]">✕</button>
+        <div class="relative min-h-[280px] bg-black md:min-h-[440px]">
+          <img id="modal-img" src="" alt="" class="h-full w-full object-cover" />
+          <span class="absolute left-4 top-4 rounded-full border border-[#D4AF37]/40 bg-[#070708]/80 px-3 py-1 text-[10px] uppercase tracking-[0.22em] text-[#E5C778]">Sample Showcase Preview</span>
+        </div>
+        <div class="flex flex-col justify-between p-6 sm:p-8">
+          <div>
+            <p id="modal-subtitle" class="text-[10px] uppercase tracking-[0.28em] text-[#C5A059]"></p>
+            <h3 id="modal-title" class="mt-2 font-serif text-3xl font-medium text-neutral-50"></h3>
+            <p id="modal-desc" class="mt-4 text-sm leading-relaxed text-neutral-300"></p>
+            <p id="modal-notes" class="mt-5 border-t border-neutral-800 pt-4 text-xs leading-relaxed text-neutral-400"></p>
+          </div>
+          <a id="modal-wa" href="#" target="_blank" rel="noopener noreferrer" class="mt-7 flex w-full items-center justify-center rounded-full bg-gold-gradient px-6 py-3.5 text-xs font-semibold uppercase tracking-[0.18em] text-[#070708]">
+            Enquire on WhatsApp
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <script type="module">
+      import * as THREE from "https://esm.sh/three@0.170.0";
+      import { RoomEnvironment } from "https://esm.sh/three@0.170.0/examples/jsm/environments/RoomEnvironment.js";
+
+      // Preloader
+      const bar = document.getElementById("preloader-bar");
+      const preloader = document.getElementById("preloader");
+      let p = 0;
+      const t = setInterval(() => {
+        p = Math.min(100, p + 8);
+        bar.style.width = p + "%";
+        if (p >= 100) clearInterval(t);
+      }, 30);
+      setTimeout(() => {
+        preloader.classList.add("opacity-0", "pointer-events-none");
+        setTimeout(() => preloader.remove(), 500);
+      }, 900);
+
+      // Navbar Scroll & Mobile Drawer
+      const navbar = document.getElementById("navbar");
+      window.addEventListener("scroll", () => {
+        if (window.scrollY > 36) {
+          navbar.classList.add("border-b", "border-[#D4AF37]/20", "bg-[#070708]/85", "py-3.5", "backdrop-blur-xl");
+          navbar.classList.remove("py-5");
+        } else {
+          navbar.classList.remove("border-b", "border-[#D4AF37]/20", "bg-[#070708]/85", "py-3.5", "backdrop-blur-xl");
+          navbar.classList.add("py-5");
+        }
+      });
+
+      const drawer = document.getElementById("mobile-drawer");
+      document.getElementById("open-menu").onclick = () => {
+        drawer.classList.remove("opacity-0", "pointer-events-none");
+      };
+      const closeDrawer = () => drawer.classList.add("opacity-0", "pointer-events-none");
+      document.getElementById("close-menu").onclick = closeDrawer;
+      document.querySelectorAll(".mobile-nav-link").forEach((a) => (a.onclick = closeDrawer));
+
+      // Data
+      const WATCHES = [
+        {
+          name: "Sovereign Open-Dial Noir",
+          subtitle: "Sample Showcase • Architectural Mechanical",
+          category: "Automatic",
+          desc: "An exposed mechanical silhouette framed in high-contrast dark metalwork, celebrating intricate gear-train artistry.",
+          notes: "Shown as a sample aesthetic example. Contact Ninad Dantale directly on WhatsApp to view currently curated timepieces in Pune.",
+          image: "https://images.unsplash.com/photo-1697016938260-00688cca27f8?auto=format&fit=crop&w=1400&q=85"
+        },
+        {
+          name: "Aurelia Champagne Dress",
+          subtitle: "Sample Showcase • Classic Dress Watch",
+          category: "Gold Edition",
+          desc: "Warm champagne-gold finishing paired with a deep obsidian dial for understated evening and formal elegance.",
+          notes: "Representative sample showcase highlighting classic gold-on-black dress proportions.",
+          image: "https://images.unsplash.com/photo-1772949400424-c64bfb7bdbd2?auto=format&fit=crop&w=1400&q=85"
+        },
+        {
+          name: "Chronographe Héritage",
+          subtitle: "Sample Showcase • Precision Chronograph",
+          category: "Chronograph",
+          desc: "Multi-register chronograph styling balanced with crisp tactile pushers and a refined dark leather strap.",
+          notes: "Sample style showcase illustrating classic chronograph aesthetics.",
+          image: "https://images.unsplash.com/photo-1606834297608-2858b9008f8e?auto=format&fit=crop&w=1400&q=85"
+        },
+        {
+          name: "Nocturne Monolith Automatic",
+          subtitle: "Sample Showcase • Contemporary Automatic",
+          category: "Automatic",
+          desc: "Brushed metallic surfaces and a luminous dark dial designed for seamless transition from boardroom to evening.",
+          notes: "Visual showcase placeholder pending updated dealer photography.",
+          image: "https://images.unsplash.com/photo-1772638904164-eed7c6b1e57e?auto=format&fit=crop&w=1400&q=85"
+        },
+        {
+          name: "Imperial Gilt Bezel Edition",
+          subtitle: "Sample Showcase • Dress & Heritage",
+          category: "Dress",
+          desc: "Rich gilded numerals resting against matte charcoal textures for collectors who appreciate heritage restraint.",
+          notes: "Sample preview representing heritage numeral styling.",
+          image: "https://images.unsplash.com/photo-1647174317920-a9c6780f825b?auto=format&fit=crop&w=1400&q=85"
+        },
+        {
+          name: "Solitaire Rose Noir",
+          subtitle: "Sample Showcase • Minimalist Gold",
+          category: "Gold Edition",
+          desc: "Sculpted metallic gold contours paired with sleek dark tones—a timeless statement of quiet confidence.",
+          notes: "Illustrative luxury watch showcase.",
+          image: "https://images.unsplash.com/photo-1772949399912-e0b11aade446?auto=format&fit=crop&w=1400&q=85"
+        }
+      ];
+
+      const waLink = (name) =>
+        `https://wa.me/919822116522?text=${encodeURIComponent(
+          `Hello Dantale Watch Dealers, I would like to enquire about "${name}" from your showcase. Please share further details.`
+        )}`;
+
+      // Render Filters & Cards
+      const categories = ["All", "Dress", "Chronograph", "Gold Edition", "Automatic"];
+      let activeCat = "All";
+      const filterEl = document.getElementById("category-filters");
+      const gridEl = document.getElementById("collection-grid");
+
+      const modal = document.getElementById("watch-modal");
+      const openModal = (w) => {
+        document.getElementById("modal-img").src = w.image;
+        document.getElementById("modal-subtitle").textContent = w.subtitle;
+        document.getElementById("modal-title").textContent = w.name;
+        document.getElementById("modal-desc").textContent = w.desc;
+        document.getElementById("modal-notes").textContent = w.notes;
+        document.getElementById("modal-wa").href = waLink(w.name);
+        modal.classList.remove("hidden");
+        modal.classList.add("flex");
+      };
+      const closeModal = () => {
+        modal.classList.add("hidden");
+        modal.classList.remove("flex");
+      };
+      document.getElementById("modal-close").onclick = closeModal;
+      modal.onclick = closeModal;
+
+      const renderCollection = () => {
+        filterEl.innerHTML = categories
+          .map(
+            (c) =>
+              `<button data-cat="${c}" class="rounded-full px-4 py-2 text-[11px] font-medium uppercase tracking-[0.18em] transition ${
+                activeCat === c
+                  ? "bg-gold-gradient text-[#070708]"
+                  : "border border-neutral-800 bg-[#111114] text-neutral-400 hover:border-[#D4AF37]/40"
+              }">${c}</button>`
+          )
+          .join("");
+
+        filterEl.querySelectorAll("button").forEach((b) => {
+          b.onclick = () => {
+            activeCat = b.dataset.cat;
+            renderCollection();
+          };
+        });
+
+        const list = activeCat === "All" ? WATCHES : WATCHES.filter((w) => w.category === activeCat);
+        gridEl.innerHTML = list
+          .map(
+            (w, idx) => `
+            <article class="luxury-card-border group flex flex-col overflow-hidden rounded-2xl bg-[#101013] transition-transform duration-500 hover:-translate-y-1.5">
+              <div class="relative aspect-[4/4.2] overflow-hidden bg-black">
+                <img src="${w.image}" alt="${w.name}" class="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105" />
+                <div class="absolute inset-0 bg-gradient-to-t from-[#101013] via-black/15 to-transparent"></div>
+                <div class="absolute left-4 top-4 rounded-full border border-[#D4AF37]/35 bg-[#070708]/80 px-3 py-1 text-[9px] uppercase tracking-[0.22em] text-[#E5C778]">Sample Preview</div>
+              </div>
+              <div class="flex flex-1 flex-col justify-between p-6">
+                <div>
+                  <p class="text-[10px] uppercase tracking-[0.24em] text-[#C5A059]">${w.category} • Showcase</p>
+                  <h3 class="mt-2 font-serif text-2xl font-medium text-neutral-50 group-hover:text-[#E5C778]">${w.name}</h3>
+                  <p class="mt-3 text-sm font-light leading-relaxed text-neutral-400">${w.desc}</p>
+                </div>
+                <div class="mt-7 flex flex-col gap-3 pt-4 sm:flex-row">
+                  <button data-idx="${idx}" class="explore-btn flex-1 rounded-full border border-neutral-700 bg-[#16161B] px-4 py-3 text-[11px] font-medium uppercase tracking-[0.16em] text-neutral-200 hover:border-[#D4AF37]/60 hover:text-[#E5C778]">Explore Details</button>
+                  <a href="${waLink(w.name)}" target="_blank" rel="noopener noreferrer" class="flex-1 text-center rounded-full bg-gold-gradient px-4 py-3 text-[11px] font-semibold uppercase tracking-[0.16em] text-[#070708]">Enquire</a>
+                </div>
+              </div>
+            </article>`
+          )
+          .join("");
+
+        gridEl.querySelectorAll(".explore-btn").forEach((btn) => {
+          btn.onclick = () => openModal(list[Number(btn.dataset.idx)]);
+        });
+      };
+      renderCollection();
+
+      // Expanding Gallery
+      const STYLES = [
+        { title: "Classic Dress Watches", tag: "01 / TIMELESS RESTRAINT", desc: "Slim profiles, uncluttered dials, and effortless elegance tailored for formal occasions.", img: "https://images.unsplash.com/photo-1623998021450-85c29c644e0d?auto=format&fit=crop&w=1400&q=85" },
+        { title: "Modern Chronographs", tag: "02 / PRECISION IN MOTION", desc: "Dynamic sub-dials and sculptural pushers engineered for visual rhythm and mechanical poise.", img: "https://images.unsplash.com/photo-1588748512649-d4b00cadf9c8?auto=format&fit=crop&w=1400&q=85" },
+        { title: "Elegant Gold Watches", tag: "03 / WARM LUMINESCENCE", desc: "Champagne and rose-gold tones capturing light with unmistakable sophistication.", img: "https://images.unsplash.com/photo-1434056886845-dac89ffe9b56?auto=format&fit=crop&w=1400&q=85" },
+        { title: "Sport-Inspired Watches", tag: "04 / ARCHITECTURAL PRESENCE", desc: "Bold bezels, robust bracelets, and commanding wrist presence built for distinction.", img: "https://images.unsplash.com/photo-1772638904187-1d1e8f1452f3?auto=format&fit=crop&w=1400&q=85" },
+        { title: "Premium Automatic Watches", tag: "05 / MECHANICAL HERITAGE", desc: "Celebrated self-winding craftsmanship showcasing the living heartbeat of horology.", img: "https://images.unsplash.com/photo-1697016938260-00688cca27f8?auto=format&fit=crop&w=1400&q=85" }
+      ];
+      let activeGallery = 0;
+      const galleryEl = document.getElementById("gallery-grid");
+      const renderGallery = () => {
+        galleryEl.innerHTML = STYLES.map((s, i) => `
+          <div data-g="${i}" class="luxury-card-border relative cursor-pointer overflow-hidden rounded-2xl bg-[#111114] transition-all duration-700 ${i === activeGallery ? "min-h-[360px] lg:flex-[2.6]" : "min-h-[220px] lg:flex-1"}">
+            <img src="${s.img}" alt="${s.title}" class="h-full w-full object-cover transition-transform duration-700 ${i === activeGallery ? "scale-105" : "opacity-75"}" />
+            <div class="absolute inset-0 bg-gradient-to-t from-[#050506] via-[#050506]/40 to-transparent"></div>
+            <div class="absolute inset-x-0 bottom-0 p-6">
+              <p class="text-[10px] uppercase tracking-[0.28em] text-[#E5C778]">${s.tag}</p>
+              <h3 class="mt-1.5 font-serif text-2xl text-white sm:text-3xl">${s.title}</h3>
+              ${i === activeGallery ? `<p class="mt-2 max-w-md text-xs font-light text-neutral-300">${s.desc}</p><a href="${waLink(s.title)}" target="_blank" rel="noopener noreferrer" class="mt-4 inline-block rounded-full border border-[#D4AF37]/60 bg-[#070708]/75 px-4 py-2 text-[10px] font-semibold uppercase tracking-[0.18em] text-[#E5C778]">Enquire on WhatsApp</a>` : ""}
+            </div>
+          </div>
+        `).join("");
+        galleryEl.querySelectorAll("[data-g]").forEach((card) => {
+          card.onmouseenter = () => { activeGallery = Number(card.dataset.g); renderGallery(); };
+        });
+      };
+      renderGallery();
+
+      // Contact Form -> WhatsApp
+      document.getElementById("whatsapp-form").onsubmit = (e) => {
+        e.preventDefault();
+        const name = document.getElementById("cust-name").value.trim();
+        const note = document.getElementById("cust-note").value.trim();
+        const msg = `${name ? `Hello Dantale Watch Dealers, my name is ${name}. ` : "Hello Dantale Watch Dealers, "}${note || "I am interested in exploring your luxury watch collection."}`;
+        window.open(`https://wa.me/919822116522?text=${encodeURIComponent(msg)}`, "_blank", "noopener,noreferrer");
+      };
+
+      // Three.js 3D Luxury Watch
+      const container = document.getElementById("hero-3d-mount");
+      try {
+        const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
+        renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+        renderer.setSize(container.clientWidth, container.clientHeight);
+        renderer.toneMapping = THREE.ACESFilmicToneMapping;
+        renderer.toneMappingExposure = 1.28;
+        container.appendChild(renderer.domElement);
+
+        const scene = new THREE.Scene();
+        const pmrem = new THREE.PMREMGenerator(renderer);
+        scene.environment = pmrem.fromScene(new RoomEnvironment(), 0.04).texture;
+
+        const camera = new THREE.PerspectiveCamera(36, container.clientWidth / container.clientHeight, 0.1, 100);
+        camera.position.set(0, 0.15, 7.2);
+
+        const keyLight = new THREE.DirectionalLight(0xfff2d6, 2.8);
+        keyLight.position.set(4, 5, 6);
+        scene.add(keyLight);
+        const rimLight = new THREE.DirectionalLight(0xd4af37, 2.2);
+        rimLight.position.set(-5, -2, -4);
+        scene.add(rimLight);
+
+        const metalDark = new THREE.MeshStandardMaterial({ color: 0x16161a, metalness: 0.92, roughness: 0.26 });
+        const gold = new THREE.MeshStandardMaterial({ color: 0xd9b552, metalness: 0.97, roughness: 0.15 });
+        const bronze = new THREE.MeshStandardMaterial({ color: 0xa67c3b, metalness: 0.94, roughness: 0.22 });
+        const dialMat = new THREE.MeshStandardMaterial({ color: 0x060608, metalness: 0.45, roughness: 0.42 });
+        const strapMat = new THREE.MeshStandardMaterial({ color: 0x12100f, metalness: 0.15, roughness: 0.72 });
+        const glassMat = new THREE.MeshPhysicalMaterial({ color: 0xffffff, roughness: 0.03, transmission: 0.88, transparent: true, opacity: 0.34, ior: 1.54, clearcoat: 1 });
+
+        const watch = new THREE.Group();
+        scene.add(watch);
+
+        const caseMesh = new THREE.Mesh(new THREE.CylinderGeometry(1.52, 1.44, 0.44, 72), metalDark);
+        caseMesh.rotation.x = Math.PI / 2;
+        watch.add(caseMesh);
+
+        const bezel = new THREE.Mesh(new THREE.TorusGeometry(1.44, 0.11, 28, 72), gold);
+        bezel.position.z = 0.2;
+        watch.add(bezel);
+
+        const dial = new THREE.Mesh(new THREE.CylinderGeometry(1.32, 1.32, 0.04, 72), dialMat);
+        dial.rotation.x = Math.PI / 2;
+        dial.position.z = 0.08;
+        watch.add(dial);
+
+        for (let i = 0; i < 12; i++) {
+          const a = (i / 12) * Math.PI * 2;
+          const m = new THREE.Mesh(new THREE.BoxGeometry(i % 3 === 0 ? 0.065 : 0.035, i % 3 === 0 ? 0.22 : 0.15, 0.03), gold);
+          m.position.set(Math.sin(a) * 1.07, Math.cos(a) * 1.07, 0.11);
+          m.rotation.z = -a;
+          watch.add(m);
+        }
+
+        const balGroup = new THREE.Group();
+        balGroup.position.set(0, -0.52, 0.115);
+        balGroup.add(new THREE.Mesh(new THREE.TorusGeometry(0.24, 0.018, 12, 40), gold));
+        watch.add(balGroup);
+
+        const hP = new THREE.Group(); hP.position.z = 0.14;
+        const hHand = new THREE.Mesh(new THREE.BoxGeometry(0.065, 0.68, 0.018), gold); hHand.position.y = 0.26; hP.add(hHand); watch.add(hP);
+        const mP = new THREE.Group(); mP.position.z = 0.165;
+        const mHand = new THREE.Mesh(new THREE.BoxGeometry(0.045, 0.98, 0.016), gold); mHand.position.y = 0.4; mP.add(mHand); watch.add(mP);
+        const sP = new THREE.Group(); sP.position.z = 0.19;
+        const sHand = new THREE.Mesh(new THREE.BoxGeometry(0.014, 1.24, 0.01), bronze); sHand.position.y = 0.42; sP.add(sHand); watch.add(sP);
+
+        for (const d of [1, -1]) {
+          for (let seg = 0; seg < 6; seg++) {
+            const s = new THREE.Mesh(new THREE.BoxGeometry(1.22 - seg * 0.03, 0.31, 0.16), strapMat);
+            s.position.set(0, d * (1.72 + seg * 0.34), -0.12 - seg * seg * 0.045);
+            s.rotation.x = d * (0.22 + seg * 0.14);
+            watch.add(s);
+          }
+        }
+
+        const crown = new THREE.Mesh(new THREE.CylinderGeometry(0.16, 0.16, 0.22, 24), gold);
+        crown.rotation.z = Math.PI / 2;
+        crown.position.set(1.61, 0, -0.01);
+        watch.add(crown);
+
+        const crystal = new THREE.Mesh(new THREE.CylinderGeometry(1.36, 1.36, 0.05, 72), glassMat);
+        crystal.rotation.x = Math.PI / 2;
+        crystal.position.z = 0.24;
+        watch.add(crystal);
+
+        const pCount = 140;
+        const pos = new Float32Array(pCount * 3);
+        for (let i = 0; i < pCount; i++) {
+          pos[i * 3] = (Math.random() - 0.5) * 9;
+          pos[i * 3 + 1] = (Math.random() - 0.5) * 8;
+          pos[i * 3 + 2] = (Math.random() - 0.5) * 5 - 1;
+        }
+        const pGeo = new THREE.BufferGeometry();
+        pGeo.setAttribute("position", new THREE.BufferAttribute(pos, 3));
+        const pts = new THREE.Points(pGeo, new THREE.PointsMaterial({ color: 0xe5c778, size: 0.032, transparent: true, opacity: 0.65 }));
+        scene.add(pts);
+
+        let px = 0, py = 0, sf = 0;
+        window.addEventListener("pointermove", (e) => {
+          px = (e.clientX / window.innerWidth - 0.5) * 2;
+          py = (e.clientY / window.innerHeight - 0.5) * 2;
+        });
+        window.addEventListener("scroll", () => { sf = Math.min(window.scrollY / 900, 1.5); });
+        window.addEventListener("resize", () => {
+          camera.aspect = container.clientWidth / container.clientHeight;
+          camera.updateProjectionMatrix();
+          renderer.setSize(container.clientWidth, container.clientHeight);
+        });
+
+        const clock = new THREE.Clock();
+        const loop = () => {
+          requestAnimationFrame(loop);
+          const el = clock.getElapsedTime();
+          const now = new Date();
+          const secs = now.getSeconds() + now.getMilliseconds() / 1000;
+          const mins = now.getMinutes() + secs / 60;
+          const hrs = (now.getHours() % 12) + mins / 60;
+          sP.rotation.z = -(secs / 60) * Math.PI * 2;
+          mP.rotation.z = -(mins / 60) * Math.PI * 2;
+          hP.rotation.z = -(hrs / 12) * Math.PI * 2;
+          balGroup.rotation.z = Math.sin(el * 8.5) * 0.9;
+          watch.rotation.y += (-0.32 + Math.sin(el * 0.42) * 0.35 + px * 0.45 + sf * 1.1 - watch.rotation.y) * 0.055;
+          watch.rotation.x += (0.16 + Math.cos(el * 0.35) * 0.1 + py * 0.28 + sf * 0.25 - watch.rotation.x) * 0.055;
+          watch.position.y = Math.sin(el * 1.1) * 0.08;
+          pts.rotation.y = el * 0.04;
+          renderer.render(scene, camera);
+        };
+        loop();
+      } catch {
+        container.innerHTML = `<div class="flex h-full items-center justify-center"><img src="https://images.unsplash.com/photo-1697016938260-00688cca27f8?auto=format&fit=crop&w=1200&q=85" class="h-[360px] w-[360px] rounded-full object-cover ring-1 ring-[#D4AF37]/40 sm:h-[460px] sm:w-[460px]" alt="Luxury Watch" /></div>`;
+      }
+    </script>
+  </body>
+</html>
